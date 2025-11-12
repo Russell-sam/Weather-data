@@ -32,5 +32,3 @@ The dashboard includes real-time temperature readings for:
 ---
 
 
-### 1. API Connection
-The OpenWeatherMap API endpoint was used:
